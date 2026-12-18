@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://areeba-433.github.io/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-areeba--433.github.io-0f3460?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="mailto:areebamumtaz786786@gmail.com"><img src="https://img.shields.io/badge/Email-areebamumtaz786786%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/areeba-mumtaz-minhas-2779a8301/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-areeba--mumtaz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
